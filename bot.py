@@ -7,10 +7,9 @@ import uuid
 import requests
 from yt_dlp import YoutubeDL
 import shutil as _sh
+from config import TOKEN
 
 # ============== SOZLAMALAR ==============
-TOKEN = "8436419962:AAHuL8NXqplswaO3KrVVrDcam5YxG0b8rvM
-"
 CHANNEL = "@Vohids_vlog"            # public kanal: "@username" ; private: -1001234567890
 INVITE_LINK = None                   # private kanal bo'lsa: "https://t.me/+XXXX"
 CONTACT_USERNAME = "Abduvohid_7767"  # @ belgisisz
